@@ -1,4 +1,4 @@
-# AtomGrade
+# AtomGrade-IoT
 Edge-cloud collaborative AI framework for multimodal handwritten STEM exam grading using structured rubric atoms and symbolic verification.
 ## Contents
 - `Supplementary_Experimental_Evidence.pdf`: Audit dossier with full per-submission (`STU_01`-`STU_10`) tables, 16-atom rubric contract, rate-limit anomaly log, emulated CPU OCR profiling, and Section 9 visual dataset & OCR capability/limitation showcase.
