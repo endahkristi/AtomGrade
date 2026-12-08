@@ -1,0 +1,67 @@
+{
+  "task1_ocr": {
+    "Traditional_OCR": {
+      "mean_cer_pct": 17.83,
+      "mean_wer_pct": 19.2,
+      "mean_latency_ms": 45.5,
+      "ram_mb": 65
+    },
+    "Small_Edge_OCR": {
+      "mean_cer_pct": 8.54,
+      "mean_wer_pct": 13.5,
+      "mean_latency_ms": 40.4,
+      "ram_mb": 48
+    },
+    "Edge_Enhanced_Vision": {
+      "mean_cer_pct": 0.2,
+      "mean_wer_pct": 0.9,
+      "mean_latency_ms": 75.4,
+      "ram_mb": 142
+    },
+    "Cloud_Reference_OCR": {
+      "mean_cer_pct": 0.0,
+      "mean_wer_pct": 0.0,
+      "mean_latency_ms": 350.4,
+      "ram_mb": 1320
+    }
+  },
+  "task2_grading": {
+    "Naive_Vector_RAG": {
+      "qwk_kappa": 0.854,
+      "pearson_r": 0.938,
+      "mae": 9.45,
+      "rmse": 10.99,
+      "mean_latency_s": 0.12,
+      "cost_per_100": 2.1,
+      "mean_bandwidth_mb": 4.2
+    },
+    "Pure_Edge_Small_LMM": {
+      "qwk_kappa": 0.981,
+      "pearson_r": 0.994,
+      "mae": 3.95,
+      "rmse": 4.78,
+      "mean_latency_s": 0.09,
+      "cost_per_100": 0.0,
+      "mean_bandwidth_mb": 0.0
+    },
+    "AtomGrade_Collaborative": {
+      "qwk_kappa": 0.999,
+      "pearson_r": 1.0,
+      "mae": 0.96,
+      "rmse": 1.09,
+      "mean_latency_s": 0.11,
+      "cost_per_100": 0.28,
+      "mean_bandwidth_mb": 0.14,
+      "offload_rate_pct": 40.0
+    },
+    "Pure_Cloud_Foundation": {
+      "qwk_kappa": 0.999,
+      "pearson_r": 1.0,
+      "mae": 0.73,
+      "rmse": 0.82,
+      "mean_latency_s": 0.25,
+      "cost_per_100": 3.1,
+      "mean_bandwidth_mb": 4.2
+    }
+  }
+}

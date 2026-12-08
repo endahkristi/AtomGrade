@@ -1,0 +1,149 @@
+{
+  "dataset_ablation_n": 10,
+  "rubric_atoms_n": 16,
+  "ablation_summary": [
+    {
+      "config": "Full Collaborative Pipeline (Adaptive Triage + Verifiers)",
+      "qwk": 0.959,
+      "pearson_r": 0.957,
+      "mae": 0.77,
+      "delta_qwk": 0.0,
+      "offload_pct": 66.2
+    },
+    {
+      "config": "w/o Edge Triage (100% Cloud Symbolic Verifiers)",
+      "qwk": 0.938,
+      "pearson_r": 0.958,
+      "mae": 1.0,
+      "delta_qwk": -0.021,
+      "offload_pct": 100.0
+    },
+    {
+      "config": "w/o Edge Triage (100% Cloud gpt-oss-120b Live)",
+      "qwk": 0.949,
+      "pearson_r": 0.97,
+      "mae": 0.63,
+      "delta_qwk": -0.01,
+      "offload_pct": 100.0
+    },
+    {
+      "config": "w/o Edge Triage (100% Cloud GPT-4o Live API)",
+      "qwk": 0.829,
+      "pearson_r": 0.965,
+      "mae": 1.38,
+      "delta_qwk": -0.13,
+      "offload_pct": 100.0
+    },
+    {
+      "config": "w/o Cloud Escalation (Pure Local Edge Matcher)",
+      "qwk": 0.718,
+      "pearson_r": 0.925,
+      "mae": 1.99,
+      "delta_qwk": -0.241,
+      "offload_pct": 0.0
+    },
+    {
+      "config": "w/o Cloud Escalation (Local Ollama qwen2.5:7b CPU)",
+      "qwk": 0.672,
+      "pearson_r": 0.902,
+      "mae": 2.1,
+      "delta_qwk": -0.287,
+      "offload_pct": 0.0
+    },
+    {
+      "config": "w/o Cloud Escalation (Local Ollama qwen2.5:1.5b CPU)",
+      "qwk": -0.047,
+      "pearson_r": -0.05,
+      "mae": 2.96,
+      "delta_qwk": -1.006,
+      "offload_pct": 0.0
+    },
+    {
+      "config": "w/o Uncertainty Gating (Random 25%, 50 seeds)",
+      "qwk": 0.798,
+      "pearson_r": 0.943,
+      "mae": 1.56,
+      "delta_qwk": -0.161,
+      "offload_pct": 25.0
+    },
+    {
+      "config": "w/o Structured Atoms (Flat Unstructured Manual)",
+      "qwk": 0.302,
+      "pearson_r": 0.449,
+      "mae": 1.28,
+      "delta_qwk": -0.657,
+      "offload_pct": 0.0
+    },
+    {
+      "config": "w/o Symbolic CAS & HNL Normalization",
+      "qwk": 0.959,
+      "pearson_r": 0.958,
+      "mae": 0.75,
+      "delta_qwk": 0.0,
+      "offload_pct": 66.2
+    },
+    {
+      "config": "w/o Prerequisite Rule Enforcement",
+      "qwk": 0.946,
+      "pearson_r": 0.935,
+      "mae": 0.72,
+      "delta_qwk": -0.013,
+      "offload_pct": 66.2
+    }
+  ],
+  "cohort_breakdown_13": {
+    "part_1": {
+      "naive_qwk": 0.732,
+      "struct_qwk": 1.0,
+      "naive_mae": 0.58,
+      "struct_mae": 0.0
+    },
+    "part_2": {
+      "naive_qwk": 0.829,
+      "struct_qwk": 0.916,
+      "naive_mae": 0.77,
+      "struct_mae": 0.38
+    },
+    "part_3": {
+      "naive_qwk": 0.732,
+      "struct_qwk": 1.0,
+      "naive_mae": 1.15,
+      "struct_mae": 0.0
+    },
+    "total_score": {
+      "naive_qwk": 0.786,
+      "struct_qwk": 0.982,
+      "naive_mae": 2.5,
+      "struct_mae": 0.38
+    },
+    "typed_subset": {
+      "n": 10,
+      "naive_mae": 1.85,
+      "struct_mae": 0.5,
+      "naive_qwk": 0.851,
+      "struct_qwk": 0.979
+    },
+    "handwritten_subset": {
+      "n": 3,
+      "naive_mae": 4.67,
+      "struct_mae": 0.0,
+      "naive_qwk": 0.066,
+      "struct_qwk": 1.0
+    }
+  },
+  "stem_7_qa_audit": {
+    "total_score": 97.5,
+    "max_score": 100.0,
+    "percentage": 97.5,
+    "criteria_count": 9,
+    "qa_types_detected": [
+      "algorithmic_code",
+      "analytical_derivation",
+      "conceptual_essay",
+      "diagnostic_fault",
+      "empirical_plot",
+      "physical_schematic",
+      "process_diagram"
+    ]
+  }
+}

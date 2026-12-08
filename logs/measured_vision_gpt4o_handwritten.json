@@ -1,0 +1,104 @@
+{
+  "model": "gpt-4o-2024-08-06",
+  "base_url": "https://api.openai.com/v1",
+  "dry_run": false,
+  "qwk_10pt": 0.867,
+  "pearson_r": 0.981,
+  "mae_10pt": 1.09,
+  "mean_latency_s": 10.08,
+  "cost_per_100_usd": 1.54,
+  "total_prompt_tokens": 37570,
+  "total_completion_tokens": 5988,
+  "per_student": [
+    {
+      "student_id": "STU_01",
+      "gt_100": 98.0,
+      "pred_100": 100.0,
+      "latency_s": 29.811,
+      "prompt_tokens": 3757,
+      "completion_tokens": 640,
+      "cost_usd": 0.015793
+    },
+    {
+      "student_id": "STU_02",
+      "gt_100": 95.0,
+      "pred_100": 80.0,
+      "latency_s": 6.062,
+      "prompt_tokens": 3757,
+      "completion_tokens": 625,
+      "cost_usd": 0.015643
+    },
+    {
+      "student_id": "STU_03",
+      "gt_100": 92.0,
+      "pred_100": 100.0,
+      "latency_s": 6.155,
+      "prompt_tokens": 3757,
+      "completion_tokens": 607,
+      "cost_usd": 0.015463
+    },
+    {
+      "student_id": "STU_04",
+      "gt_100": 82.0,
+      "pred_100": 73.5,
+      "latency_s": 5.843,
+      "prompt_tokens": 3757,
+      "completion_tokens": 578,
+      "cost_usd": 0.015172
+    },
+    {
+      "student_id": "STU_05",
+      "gt_100": 94.0,
+      "pred_100": 90.0,
+      "latency_s": 25.91,
+      "prompt_tokens": 3757,
+      "completion_tokens": 594,
+      "cost_usd": 0.015332
+    },
+    {
+      "student_id": "STU_06",
+      "gt_100": 80.0,
+      "pred_100": 65.0,
+      "latency_s": 5.447,
+      "prompt_tokens": 3757,
+      "completion_tokens": 636,
+      "cost_usd": 0.015752
+    },
+    {
+      "student_id": "STU_07",
+      "gt_100": 72.0,
+      "pred_100": 67.5,
+      "latency_s": 5.421,
+      "prompt_tokens": 3757,
+      "completion_tokens": 597,
+      "cost_usd": 0.015362
+    },
+    {
+      "student_id": "STU_08",
+      "gt_100": 25.0,
+      "pred_100": 0.0,
+      "latency_s": 5.411,
+      "prompt_tokens": 3757,
+      "completion_tokens": 556,
+      "cost_usd": 0.014953
+    },
+    {
+      "student_id": "STU_09",
+      "gt_100": 88.0,
+      "pred_100": 85.0,
+      "latency_s": 5.409,
+      "prompt_tokens": 3757,
+      "completion_tokens": 638,
+      "cost_usd": 0.015773
+    },
+    {
+      "student_id": "STU_10",
+      "gt_100": 38.0,
+      "pred_100": 13.5,
+      "latency_s": 5.353,
+      "prompt_tokens": 3757,
+      "completion_tokens": 517,
+      "cost_usd": 0.014562
+    }
+  ]
+}
